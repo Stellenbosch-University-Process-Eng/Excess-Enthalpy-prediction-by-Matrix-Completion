@@ -1,5 +1,5 @@
 # Pure_MC
-Respository for Article: **Prediction of excess enthalpy in binary mixtures through probabilistic matrix completion, with a GP enforced smoothness constraint** (#insert doi) by 
+Respository for Article: **Prediction of excess enthalpy in binary mixtures through probabilistic matrix completion, with a GP enforced smoothness constraint** [(10.1021/acs.iecr.5c03247)](https://doi.org/10.1021/acs.iecr.5c03247) by 
 Garren Hermanus, Tobi Louw and Jamie Cripwell
 
 
@@ -80,4 +80,5 @@ home_path
                         ├── <txt file> (stan output)
                         ├── inits.json (inits file not needed if csv file is good)
 ```
+
 
